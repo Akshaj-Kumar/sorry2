@@ -1,5 +1,8 @@
 # I Am Sorry 🥺💗 (`sorry2`)
 
+**Live URL:** https://sorry2-rho.vercel.app/  
+**GitHub Repository:** https://github.com/Akshaj-Kumar/sorry2
+
 An animated, interactive "I Am Sorry" scrapbook & pleading-cards apology website crafted with React, Tailwind CSS, Framer Motion, canvas-confetti, and synthesized Web Audio music & sound effects.
 
 ## Features
